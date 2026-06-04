@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:nti_ass3/core/colors_manager.dart';
 import 'package:nti_ass3/core/utils/context_extensions.dart';
-import 'package:nti_ass3/features/bmi_calculator/s2screen.dart';
+import 'package:nti_ass3/features/bmi/s2screen.dart';
 import 'package:nti_ass3/features/home/cubit/logic.dart';
 import 'package:nti_ass3/features/home/cubit/state.dart';
 import 'package:nti_ass3/features/home/widget/select_gender.dart';

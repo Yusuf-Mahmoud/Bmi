@@ -1,15 +1,18 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:nti_ass3/features/bmi_calculator/cubit/state.dart';
 
-class BmiCubit extends Cubit<BmiState> {
-  BmiCubit() : super(BmiState());
+part 'input_state.dart';
+
+class InputCubit extends Cubit<InputState> {
+  InputCubit() : super(InputState());
 
   void increaseWeight() {
     emit(state.copyWith(weight: state.weight + 1));
   }
 
   void decreaseWeight() {
-    emit(state.copyWith(weight: state.weight - 1));
+    if (state.weight > 1) {
+      emit(state.copyWith(weight: state.weight - 1));
+    }
   }
 
   void increaseAge() {
@@ -17,10 +20,16 @@ class BmiCubit extends Cubit<BmiState> {
   }
 
   void decreaseAge() {
-    emit(state.copyWith(age: state.age - 1));
+    if (state.age > 1) {
+      emit(state.copyWith(age: state.age - 1));
+    }
   }
 
   void changeHeight(double value) {
     emit(state.copyWith(height: value));
+  }
+
+  void reset() {
+    emit(InputState());
   }
 }

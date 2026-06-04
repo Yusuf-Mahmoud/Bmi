@@ -3,9 +3,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter/material.dart';
 import 'package:nti_ass3/core/colors_manager.dart';
 import 'package:nti_ass3/core/utils/context_extensions.dart';
-import 'package:nti_ass3/features/bmi_calculator/cubit/logic.dart';
-import 'package:nti_ass3/features/bmi_calculator/cubit/state.dart';
-import 'package:nti_ass3/features/bmi_calculator/widget/counter_box.dart';
+import 'package:nti_ass3/features/bmi/cubit/logic.dart';
+import 'package:nti_ass3/features/bmi/cubit/state.dart';
+import 'package:nti_ass3/features/bmi/widget/counter_box.dart';
 import 'package:nti_ass3/features/result/bmicalculate.dart';
 import 'package:nti_ass3/features/result/widget/bmirsl.dart';
 
