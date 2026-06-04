@@ -1,4 +1,3 @@
-<img width="1080" height="2400" alt="res" src="https://github.com/user-attachments/assets/50c52c92-7493-4efa-9814-b2366adc3d22" /># BMI Calculator
 
 A Flutter application for calculating Body Mass Index (BMI) based on user's height, weight, age, and gender.
 
